@@ -1,506 +1,1565 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#1E2761">
-<meta name="description" content="SHAATRINEXL develops technology solutions across artificial intelligence, quantitative analytics, intelligent automation, financial technology, software development and data analytics.">
-<meta name="keywords" content="SHAATRINEXL, AI, quantitative analytics, intelligent automation, fintech, software development, mobile apps, Power BI, data analytics">
-<meta name="author" content="SHAATRINEXL">
-<meta property="og:title" content="SHAATRINEXL | Intelligence. Innovation. Automation.">
-<meta property="og:description" content="Technology, analytics and intelligent automation for a data-driven future.">
-<title>SHAATRINEXL | Intelligence. Innovation. Automation.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@400;600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"SHAATRINEXL","description":"Technology company focused on AI, quantitative analytics, intelligent automation, financial technology, software development and data analytics.","address":{"@type":"PostalAddress","addressLocality":"Chennai","addressRegion":"Tamil Nadu","addressCountry":"IN"},"email":"gane5hkumar@yahoo.com"}
-</script>
-<style>
-:root{--navy:#1E2761;--blue:#408EC6;--deep:#121941;--paper:#EEF2F9;--white:#fff;--ink:#141B3C;--muted:#56607F;--line:#1E276126;--rail:232px;--pad:clamp(20px,5vw,76px);--display:"Unbounded",system-ui,sans-serif;--body:"Manrope",system-ui,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-h1,h2,h3{font-family:var(--display);color:var(--navy);line-height:1.2;font-weight:600}
-h2{font-size:clamp(23px,2.7vw,38px);letter-spacing:-.03em;margin:14px 0 16px;max-width:20ch}
-.label{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--blue)}
-.label svg{width:34px;height:12px;fill:none;stroke:currentColor;stroke-width:2}
-.lead{color:var(--muted);max-width:56ch}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1E2761">
 
-/* side rail */
-.rail{position:fixed;inset:0 auto 0 0;width:var(--rail);background:var(--navy);color:#fff;z-index:30;display:flex;flex-direction:column;padding:28px 22px;overflow-y:auto}
-.logo{display:flex;flex-direction:column;gap:12px}
-.logo svg{width:54px;height:54px}
-.logo b{font-family:var(--display);font-size:19px;font-weight:700;letter-spacing:.04em;line-height:1}
-.logo b i{font-style:normal;font-weight:400;color:#8CC4EC}
-.logo small{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.52em;color:#B9C6EA;margin-top:-4px}
-.logo small:after{content:"";height:1px;flex:1;background:#408EC6}
-.links{margin:auto 0;display:flex;flex-direction:column;position:relative}
-.links:before{content:"";position:absolute;left:5px;top:20px;bottom:20px;width:1px;background:#ffffff2e}
-.links a{display:flex;align-items:center;gap:16px;padding:10px 0;font-size:14px;color:#B9C6EA;position:relative;transition:color .2s}
-.links a:before{content:"";width:11px;height:11px;background:var(--navy);border:1.5px solid #8b98c6;transform:rotate(45deg);flex:none;transition:.25s}
-.links a:hover,.links a.on{color:#fff}
-.links a.on:before{background:var(--blue);border-color:#fff;box-shadow:0 0 0 5px #408ec640}
-.enquire{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--blue);color:#fff;font-weight:700;font-size:14px;padding:6px 6px 6px 18px;border-radius:40px}
-.enquire span{width:36px;height:36px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;transition:transform .3s}
-.enquire:hover span{transform:rotate(45deg)}
-.topbar,.fab{display:none}
-.page{margin-left:var(--rail)}
-section{padding:clamp(70px,9vw,120px) var(--pad);scroll-margin-top:0;position:relative}
+  <!-- Primary SEO -->
+  <title>SHAATRINEXL SOLUTIONS | Software, AI & Data Analytics Company</title>
 
-/* hero */
-#home{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding:0;background:var(--white)}
-.hero-text{padding:clamp(32px,6vh,80px) var(--pad) 10px}
-h1{font-size:clamp(27px,min(3.9vw,7.4vh),62px);letter-spacing:-.04em;line-height:1.16;margin:16px 0 20px;max-width:21ch}
-h1 span{color:var(--blue)}
-.hero-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:26px}
-.actions{display:flex;flex-wrap:wrap;gap:26px;font-weight:700;font-size:14px}
-.actions a{padding-bottom:6px;border-bottom:2px solid var(--blue);color:var(--navy);transition:.2s}
-.actions a:hover{color:var(--blue);border-color:var(--navy)}
-.field{position:relative;flex:1;min-height:200px}
-#signal{position:absolute;inset:0;width:100%;height:100%;display:block}
-.field ul{position:absolute;inset:auto var(--pad) 14px;display:flex;justify-content:space-between;list-style:none;font-size:12px;font-weight:700;color:var(--navy);pointer-events:none}
-.pillars{display:grid;grid-template-columns:repeat(4,1fr);background:var(--navy);color:#fff;list-style:none}
-.pillars li{padding:20px 16px;font-size:13px;font-weight:700;border-left:1px solid #ffffff24;text-align:center}
+  <meta name="description"
+    content="SHAATRINEXL SOLUTIONS is a technology company based in Chennai, India, delivering web development, software development, mobile applications, AI, Power BI and data analytics solutions.">
 
-/* about: statement + rising steps */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,70px);margin-top:34px}
-.split p{color:var(--muted)}
-.split p:first-child{font-size:18px;color:var(--ink)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);align-items:end;margin-top:70px;border-bottom:2px solid var(--navy)}
-.step{padding:22px 18px 26px;border-top:2px solid var(--blue);border-left:1px solid var(--line);background:linear-gradient(180deg,#408ec624,#408ec600)}
-.step:nth-child(1){min-height:250px}.step:nth-child(2){min-height:300px}.step:nth-child(3){min-height:350px}.step:nth-child(4){min-height:400px}
-.step small{display:block;font-weight:700;color:var(--blue);margin-bottom:14px}
-.step h3{font-size:16px;margin-bottom:12px}
-.step p{font-size:14px;color:var(--muted)}
+  <meta name="keywords"
+    content="SHAATRINEXL, SHAATRINEXL SOLUTIONS, SHAATRINEXL Chennai, software development company Chennai, web development, mobile app development, artificial intelligence, AI solutions, Power BI, data analytics, quantitative analytics, fintech, automation">
 
-/* what we do: console */
-#what{background:var(--white)}
-.console{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);margin-top:44px;border:1px solid var(--line);border-radius:4px 60px 4px 4px;overflow:hidden}
-.tabs{display:flex;flex-direction:column}
-.tab{flex:1;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:24px 26px;font:600 15px var(--display);color:var(--navy);cursor:pointer;transition:background .25s,padding .25s}
-.tab:last-child{border-bottom:0}
-.tab:hover{background:var(--paper)}
-.tab[aria-selected=true]{background:var(--blue);color:#fff;padding-left:40px}
-.panels{background:var(--navy);color:#fff;min-height:400px;display:grid}
-.panel{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:space-between;gap:30px;animation:in .5s ease}
-.panel[hidden]{display:none}
-.panel svg{width:100%;max-width:420px;height:180px;fill:none;stroke:#8CC4EC;stroke-width:1.6}
-.panel svg .dash{stroke-dasharray:7 8;animation:flow 2.4s linear infinite}
-.panel h3{color:#fff;font-size:22px;margin-bottom:12px}
-.panel p{color:#CBD5F2;max-width:48ch}
-.tags{display:flex;flex-wrap:wrap;margin-top:28px;list-style:none}
-.tags li{font-size:13px;font-weight:700;color:var(--navy);padding:4px 18px;border-right:2px solid var(--blue)}
-.tags li:first-child{padding-left:0}.tags li:last-child{border:0}
+  <meta name="author" content="SHAATRINEXL SOLUTIONS">
 
-/* services: index rows */
-.rows{margin-top:44px;border-top:2px solid var(--navy)}
-.row{display:grid;grid-template-columns:76px minmax(0,1fr) minmax(0,1.2fr) 46px;gap:24px;align-items:center;padding:32px 18px;border-bottom:1px solid var(--line);position:relative;isolation:isolate}
-.row:before{content:"";position:absolute;inset:0;background:var(--navy);transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.7,0,.2,1);z-index:-1}
-.row svg{width:54px;height:54px;fill:none;stroke:var(--blue);stroke-width:1.8}
-.row h3{font-size:clamp(17px,2vw,25px);transition:color .3s}
-.row p{font-size:14px;color:var(--muted);transition:color .3s}
-.row a{width:44px;height:44px;border:1px solid var(--blue);border-radius:50%;display:grid;place-items:center;color:var(--blue);font-size:18px;transition:.3s}
-.row:hover:before,.row:focus-within:before{transform:scaleX(1)}
-.row:hover h3,.row:focus-within h3{color:#fff}
-.row:hover p,.row:focus-within p{color:#CBD5F2}
-.row:hover a,.row:focus-within a{background:var(--blue);color:#fff;transform:rotate(45deg)}
+  <meta name="robots" content="index, follow, max-image-preview:large">
 
-/* careers: path */
-#careers{background:var(--blue);color:#fff;clip-path:polygon(0 0,calc(100% - 90px) 0,100% 90px,100% 100%,90px 100%,0 calc(100% - 90px))}
-#careers h2,#careers .label{color:#fff}
-#careers p{max-width:68ch;color:#fff;font-weight:500}
-.path{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin:56px 0 40px;position:relative}
-.path:before{content:"";position:absolute;left:0;right:0;top:13px;border-top:2px dashed #ffffffa0}
-.path li{position:relative;padding-top:46px;font:600 14px var(--display)}
-.path li:before{content:"";position:absolute;top:0;left:0;width:28px;height:28px;border-radius:50%;background:var(--navy);border:6px solid #fff}
-.pill{display:inline-block;background:var(--navy);color:#fff;font-weight:700;font-size:14px;padding:14px 28px;border-radius:40px;border:0;font-family:var(--body);cursor:pointer}
-.pill:hover{background:var(--deep)}
+  <link rel="canonical" href="https://www.shaatrinexl.com/">
 
-/* contact */
-.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(30px,5vw,70px);margin-top:44px}
-dl div{padding:18px 0;border-bottom:1px solid var(--line)}
-dt{font-size:13px;font-weight:700;color:var(--blue)}
-dd{color:var(--navy);font-weight:500;overflow-wrap:anywhere}
-dd a{border-bottom:1px solid var(--blue)}
-form{background:var(--white);padding:clamp(24px,3vw,40px);border-radius:4px 60px 4px 4px;box-shadow:0 30px 60px -30px #1e276155}
-.f{display:block;font-size:13px;font-weight:700;color:var(--navy);margin-bottom:22px}
-.f input,.f select,.f textarea{display:block;width:100%;margin-top:4px;border:0;border-bottom:2px solid var(--line);background:none;font:500 16px var(--body);color:var(--ink);padding:9px 0;border-radius:0}
-.f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--blue)}
-.note{font-size:12px;color:var(--muted);margin-top:12px}
+  <!-- Open Graph SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SHAATRINEXL SOLUTIONS">
+  <meta property="og:title" content="SHAATRINEXL SOLUTIONS | Technology & Innovation">
+  <meta property="og:description"
+    content="Web development, software development, mobile applications, AI, Power BI and data analytics solutions by SHAATRINEXL SOLUTIONS.">
+  <meta property="og:url" content="https://www.shaatrinexl.com/">
 
-/* enquiry popup */
-dialog{margin:auto;width:min(440px,calc(100% - 32px));max-height:calc(100% - 32px);border:0;border-top:5px solid var(--blue);border-radius:4px 40px 4px 4px;padding:34px 30px 28px;background:var(--white);color:var(--ink);box-shadow:0 30px 70px #12194166}
-dialog::backdrop{background:#121941b3;backdrop-filter:blur(3px)}
-dialog[open]{animation:pop .3s ease}
-dialog h3{font-size:19px;margin-bottom:12px}
-dialog p{font-size:14px;color:var(--muted);margin-bottom:12px}
-dialog .mail{display:block;font-size:16px;font-weight:700;color:var(--navy);background:var(--paper);padding:12px 14px;border-radius:6px;margin-bottom:12px;overflow-wrap:anywhere;user-select:all}
-.choices{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.pill.alt{background:var(--white);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
-.pill.alt:hover{background:var(--paper)}
-@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}}
+  <!-- Twitter SEO -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SHAATRINEXL SOLUTIONS">
+  <meta name="twitter:description"
+    content="Technology, AI, software development and data analytics solutions in Chennai, India.">
 
-/* footer */
-footer{background:var(--deep);color:#B9C6EA;padding:54px var(--pad) 30px;font-size:13px;overflow:hidden}
-.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
-.foot nav{display:flex;flex-wrap:wrap;gap:22px}
-.foot a:hover{color:#fff}
-.giant{display:block;width:100%;margin:34px 0 18px}
-.giant text{font-family:var(--display);font-weight:700;font-size:118px;fill:none;stroke:#408EC6;stroke-width:1.2}
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@400;600;700&display=swap"
+    rel="stylesheet">
 
-.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
-.js .reveal.show{opacity:1;transform:none}
-@keyframes in{from{opacity:0;transform:translateX(18px)}}
-@keyframes flow{to{stroke-dashoffset:-30}}
 
-@media(max-width:1100px){
-.steps{grid-template-columns:1fr 1fr;align-items:stretch}
-.step:nth-child(n){min-height:0}
-.row{grid-template-columns:60px minmax(0,1fr) 46px}
-.row p{grid-column:2/4;grid-row:2}
-}
-@media(max-width:900px){
-.rail{inset:0;width:auto;padding:90px 28px 30px;transform:translateY(-105%);visibility:hidden;transition:transform .4s,visibility .4s}
-.rail.open{transform:none;visibility:visible}
-.rail .logo{display:none}
-.topbar{display:flex;position:fixed;inset:0 0 auto;height:66px;z-index:40;background:var(--navy);color:#fff;align-items:center;justify-content:space-between;padding:0 18px}
-.topbar .logo{flex-direction:row;align-items:center;gap:10px}
-.topbar .logo svg{width:38px;height:38px}
-.topbar .logo span{display:flex;flex-direction:column;gap:7px}
-.topbar .logo b{font-size:15px}
-.topbar .logo small:after{display:none}
-.menu{background:none;border:1px solid #ffffff55;border-radius:40px;color:#fff;font:700 13px var(--body);padding:8px 16px;cursor:pointer}
-.fab{display:flex;position:fixed;right:16px;bottom:16px;z-index:25;box-shadow:0 10px 28px #12194166}
-.page{margin-left:0;padding-top:66px}
-section{scroll-margin-top:66px}
-#home{min-height:calc(100svh - 66px)}
-.split,.console,.contact{grid-template-columns:1fr}
-}
-@media(max-width:600px){
-.pillars{grid-template-columns:1fr 1fr}
-.pillars li{border-bottom:1px solid #ffffff24}
-.steps,.path{grid-template-columns:1fr}
-.path:before{right:auto;top:0;bottom:0;left:13px;border-top:0;border-left:2px dashed #ffffffa0}
-.path li{padding:2px 0 34px 48px}
-.field ul{font-size:10px}
-#careers{clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,40px 100%,0 calc(100% - 40px))}
-}
-@media(prefers-reduced-motion:reduce){
-html{scroll-behavior:auto}
-*,*:before,*:after{animation:none!important;transition:none!important}
-.js .reveal{opacity:1;transform:none}
-}
-</style>
-</head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="mark" viewBox="0 0 64 64">
-    <path d="M32 3 59 18.5v27L32 61 5 45.5v-27Z" fill="none" stroke="#408EC6" stroke-width="2"/>
-    <path d="M15 47 32 15l17 32" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-    <path d="M19 41 28 34l7 5 14-14" fill="none" stroke="#8CC4EC" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="49" cy="25" r="4" fill="#408EC6"/>
-  </symbol>
-  <symbol id="tick" viewBox="0 0 34 12"><path d="M1 9h7l4-7 6 9 5-8 3 4h7"/></symbol>
-</svg>
-
-<div class="topbar">
-  <a class="logo" href="#home"><svg><use href="#mark"/></svg><span><b>SHAATRI<i>NEXL</i></b><small>SOLUTION</small></span></a>
-  <button class="menu" id="menu" aria-expanded="false" aria-controls="rail">Menu</button>
-</div>
-
-<header class="rail" id="rail">
-  <a class="logo" href="#home" aria-label="SHAATRINEXL Solution home"><svg><use href="#mark"/></svg><b>SHAATRI<i>NEXL</i></b><small>SOLUTION</small></a>
-  <nav class="links" aria-label="Main navigation">
-    <a href="#home">Home</a><a href="#about">About Us</a><a href="#what">What We Do</a><a href="#services">Services</a><a href="#careers">Careers</a><a href="#contact">Contact</a>
-  </nav>
-  <a class="enquire" href="#contact">Enquire now <span aria-hidden="true">↗</span></a>
-</header>
-
-<a class="enquire fab" href="#contact">Enquire <span aria-hidden="true">↗</span></a>
-
-<main class="page">
-<section id="home">
-  <div class="hero-text">
-    <span class="label"><svg><use href="#tick"/></svg>Technology · Intelligence · Progress</span>
-    <h1>Building intelligent solutions for a <span>connected future.</span></h1>
-    <div class="hero-row">
-      <p class="lead">SHAATRINEXL brings together artificial intelligence, quantitative analytics, software engineering and intelligent automation to simplify complex challenges and support better decisions.</p>
-      <div class="actions"><a href="#what">Explore What We Do →</a><a href="#about">Discover SHAATRINEXL</a></div>
-    </div>
-  </div>
-  <div class="field">
-    <canvas id="signal" aria-hidden="true"></canvas>
-    <ul><li>DATA</li><li>AI &amp; ML</li><li>FINTECH</li></ul>
-  </div>
-  <ul class="pillars"><li>Intelligent Technology</li><li>Data-Driven Thinking</li><li>Engineering Excellence</li><li>Continuous Learning</li></ul>
-</section>
-
-<section id="about">
-  <div class="reveal">
-    <span class="label"><svg><use href="#tick"/></svg>About SHAATRINEXL</span>
-    <h2>Technology with purpose. Innovation with impact.</h2>
-    <p class="lead">We build practical technology that simplifies work and supports better decisions.</p>
-  </div>
-  <div class="split reveal">
-    <p>SHAATRINEXL is an emerging technology initiative developing solutions through artificial intelligence, quantitative analytics and intelligent automation. We aim to empower individuals and businesses with data-driven technologies that simplify complex challenges, strengthen decision-making and support digital transformation.</p>
-    <p>Our focus includes financial technology platforms combining algorithmic trading, real-time market intelligence, strategy backtesting, predictive analytics and intelligent risk management. We also value practical learning, technical mentorship and the growth of future technology professionals.</p>
-  </div>
-  <div class="steps reveal">
-    <article class="step"><small>01 Mission</small><h3>Empower through technology</h3><p>Build accessible, data-driven solutions that simplify challenges and improve decisions.</p></article>
-    <article class="step"><small>02 Vision</small><h3>Build for the future</h3><p>Grow an innovation-led technology ecosystem where ideas become useful digital solutions.</p></article>
-    <article class="step"><small>03 Approach</small><h3>Engineer with purpose</h3><p>Combine analytical thinking, responsible engineering and continuous improvement.</p></article>
-    <article class="step"><small>04 Values</small><h3>Learn and collaborate</h3><p>Encourage curiosity, mentorship, teamwork and engineering excellence.</p></article>
-  </div>
-</section>
-
-<section id="what">
-  <div class="reveal">
-    <span class="label"><svg><use href="#tick"/></svg>What We Do</span>
-    <h2>Where intelligence meets engineering.</h2>
-    <p class="lead">Our focus areas combine emerging technologies with practical software and analytical capabilities.</p>
-  </div>
-  <div class="console reveal">
-    <div class="tabs" role="tablist" aria-label="Focus areas">
-      <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="true">Artificial Intelligence</button>
-      <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false">Quantitative Analytics</button>
-      <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false">Intelligent Automation</button>
-      <button class="tab" role="tab" id="t4" aria-controls="p4" aria-selected="false">Financial Technology</button>
-    </div>
-    <div class="panels">
-      <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
-        <svg viewBox="0 0 420 180" aria-hidden="true"><path class="dash" d="M40 40 180 30 320 90M40 40l140 60 140-10M40 140l140-40L320 90M40 140l140 15 140-65M40 40l140 115M40 140 180 30"/><g fill="#1E2761"><circle cx="40" cy="40" r="11"/><circle cx="40" cy="140" r="11"/><circle cx="180" cy="30" r="11"/><circle cx="180" cy="100" r="11"/><circle cx="180" cy="155" r="11"/><circle cx="320" cy="90" r="17"/></g></svg>
-        <div><h3>Artificial Intelligence</h3><p>AI and machine learning approaches for intelligent workflows, pattern discovery, predictive insights and data-assisted decisions.</p></div>
-      </div>
-      <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2">
-        <svg viewBox="0 0 420 180" aria-hidden="true"><path d="M20 10v150h390"/><path class="dash" d="M20 150C110 148 140 30 210 30s100 118 200 120"/><path d="M80 160v-22M115 160v-50M150 160V72M185 160V36M220 160V32M255 160V58M290 160v-68M325 160v-36M360 160v-18"/></svg>
-        <div><h3>Quantitative Analytics</h3><p>Analytical methods, statistical thinking and data modelling to understand complex information and evaluate strategies.</p></div>
-      </div>
-      <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3">
-        <svg viewBox="0 0 420 180" aria-hidden="true"><rect x="10" y="65" width="80" height="50" rx="8"/><rect x="170" y="10" width="80" height="50" rx="8"/><rect x="170" y="120" width="80" height="50" rx="8"/><rect x="330" y="65" width="80" height="50" rx="25"/><path class="dash" d="M90 90h40V35h40M130 90v55h40M250 35h40v55h40M250 145h40V90"/></svg>
-        <div><h3>Intelligent Automation</h3><p>Automation-led workflows that reduce repetitive effort, connect processes and improve operational consistency.</p></div>
-      </div>
-      <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4">
-        <svg viewBox="0 0 420 180" aria-hidden="true"><path d="M35 100v60M85 80v70M135 95v55M185 60v70M235 70v55M285 35v75M335 40v55M385 10v65"/><g fill="#8CC4EC"><path d="M25 115h20v30H25zM75 100h20v35H75zM175 75h20v40h-20zM275 50h20v45h-20zM375 22h20v40h-20z"/></g><g fill="#1E2761"><path d="M125 108h20v28h-20zM225 82h20v30h-20zM325 52h20v30h-20z"/></g><path class="dash" d="M10 150 135 118 235 100 335 62 410 30"/></svg>
-        <div><h3>Financial Technology</h3><p>Technology concepts for algorithmic trading, market intelligence, backtesting, predictive analytics and risk management.</p></div>
-      </div>
-    </div>
-  </div>
-  <ul class="tags"><li>AI &amp; Machine Learning</li><li>Market Intelligence</li><li>Algorithmic Trading</li><li>Predictive Analytics</li><li>Backtesting</li><li>Risk Management</li><li>Workflow Automation</li></ul>
-</section>
-
-<section id="services">
-  <div class="reveal">
-    <span class="label"><svg><use href="#tick"/></svg>Our Services</span>
-    <h2>Digital capabilities for real-world needs.</h2>
-    <p class="lead">From planning and development to analytics and automation, we focus on practical solutions around business requirements.</p>
-  </div>
-  <div class="rows reveal">
-    <article class="row">
-      <svg viewBox="0 0 54 54" aria-hidden="true"><rect x="4" y="8" width="46" height="38" rx="4"/><path d="M4 19h46M11 14h2M17 14h2M21 27l-7 6 7 6M33 27l7 6-7 6"/></svg>
-      <h3>Web Development</h3><p>Responsive websites and web applications designed for usability, performance and a clear digital presence.</p>
-      <a href="#contact" data-topic="Web Development" aria-label="Enquire about Web Development">↗</a>
-    </article>
-    <article class="row">
-      <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M27 4 48 15 27 26 6 15ZM6 27l21 11 21-11M6 39l21 11 21-11"/></svg>
-      <h3>Software Development</h3><p>Custom software solutions that support business workflows, operational needs and process improvement.</p>
-      <a href="#contact" data-topic="Software Development" aria-label="Enquire about Software Development">↗</a>
-    </article>
-    <article class="row">
-      <svg viewBox="0 0 54 54" aria-hidden="true"><rect x="14" y="3" width="26" height="48" rx="6"/><path d="M23 9h8M23 44h8M20 22h14M20 29h9"/></svg>
-      <h3>Mobile App Development</h3><p>Mobile application experiences planned around user needs, functionality and connected services.</p>
-      <a href="#contact" data-topic="Mobile App Development" aria-label="Enquire about Mobile App Development">↗</a>
-    </article>
-    <article class="row">
-      <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M5 5v44h44M14 41V29h6v12M26 41V19h6v22M38 41V10h6v31"/></svg>
-      <h3>Power BI &amp; Data Analytics</h3><p>Data preparation, modelling, interactive dashboards and reporting to turn information into useful insights.</p>
-      <a href="#contact" data-topic="Power BI & Data Analytics" aria-label="Enquire about Power BI and Data Analytics">↗</a>
-    </article>
-  </div>
-</section>
-
-<section id="careers">
-  <div class="reveal">
-    <span class="label"><svg><use href="#tick"/></svg>Careers &amp; Learning</span>
-    <h2>Learn by building. Grow by solving.</h2>
-    <p>We believe the next generation of technology professionals grows through practical exposure, guidance and continuous learning. Our planned paid internship programmes are intended to offer hands-on project experience, technical mentorship and opportunities to strengthen professional skills in emerging technologies.</p>
-    <ul class="path"><li>Hands-on Project Exposure</li><li>Technical Mentorship</li><li>Practical Learning</li></ul>
-    <a class="pill" href="#contact" data-topic="Careers & Learning">Contact Us →</a>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="reveal">
-    <span class="label"><svg><use href="#tick"/></svg>Contact</span>
-    <h2>Connect with SHAATRINEXL.</h2>
-    <p class="lead">For company-related communication, reach us through the contact details below.</p>
-  </div>
-  <div class="contact reveal">
-    <dl>
-      <div><dt>Company</dt><dd>SHAATRINEXL</dd></div>
-      <div><dt>Location</dt><dd>Chennai, Tamil Nadu, India</dd></div>
-      <div><dt>Email</dt><dd><a href="mailto:gane5hkumar@yahoo.com">gane5hkumar@yahoo.com</a></dd></div>
-      <div><dt>Contact</dt><dd>For business communication, please use the company email above.</dd></div>
-    </dl>
-    <form id="form">
-      <label class="f">Your name<input name="name" required autocomplete="name"></label>
-      <label class="f">I am interested in
-        <select name="topic" id="topic"><option>General enquiry</option><option>Web Development</option><option>Software Development</option><option>Mobile App Development</option><option>Power BI &amp; Data Analytics</option><option>Careers &amp; Learning</option></select>
-      </label>
-      <label class="f">Message<textarea name="message" rows="3" required></textarea></label>
-      <button class="pill" type="submit">Send enquiry →</button>
-          </form>
-  </div>
-</section>
-
-<dialog id="notice" aria-labelledby="noticeTitle">
-  <h3 id="noticeTitle">Thank you for your enquiry</h3>
-  <p>We apologise for the inconvenience. Our online enquiry system is not yet connected, so this form cannot send your message at the moment.</p>
-  <p>We kindly request you to email your enquiry directly to:</p>
-  <span class="mail">gane5hkumar@yahoo.com</span>
-  <p>Your details remain in the form. You can copy them and paste them into your email.</p>
-  <div class="choices">
-    <button type="button" class="pill" id="ok" autofocus>OK</button>
-    <button type="button" class="pill alt" id="copy">Copy my message</button>
-  </div>
-</dialog>
-
-<footer>
-  <div class="foot">
-    <span>Intelligence. Innovation. Automation.</span>
-    <nav aria-label="Footer"><a href="#about">About</a><a href="#what">What We Do</a><a href="#services">Services</a><a href="#careers">Careers</a><a href="#contact">Contact</a></nav>
-  </div>
-  <svg class="giant" viewBox="0 0 1000 130" aria-hidden="true"><text x="2" y="112" textLength="996" lengthAdjust="spacingAndGlyphs">SHAATRINEXL</text></svg>
-  <div>© <span id="year"></span> SHAATRINEXL. All rights reserved.</div>
-</footer>
-</main>
-
-<script>
-(() => {
-  document.documentElement.classList.add("js");
-  const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
-  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  $("#year").textContent = new Date().getFullYear();
-
-  // mobile menu
-  const rail = $("#rail"), menu = $("#menu");
-  const setMenu = open => {
-    rail.classList.toggle("open", open);
-    menu.setAttribute("aria-expanded", String(open));
-    menu.textContent = open ? "Close" : "Menu";
-  };
-  menu.addEventListener("click", () => setMenu(!rail.classList.contains("open")));
-  $$(".rail a").forEach(a => a.addEventListener("click", () => setMenu(false)));
-  addEventListener("keydown", e => e.key === "Escape" && setMenu(false));
-
-  // highlight current section
-  const links = $$(".links a");
-  const spy = () => {
-    let id = "home";
-    $$("section").forEach(s => { if (s.getBoundingClientRect().top < innerHeight * .4) id = s.id; });
-    if (innerHeight + scrollY >= document.body.scrollHeight - 4) id = "contact";
-    links.forEach(a => a.classList.toggle("on", a.hash === "#" + id));
-  };
-  addEventListener("scroll", spy, { passive: true }); spy();
-
-  // focus area tabs
-  const tabs = $$(".tab");
-  const select = tab => tabs.forEach(t => {
-    const on = t === tab;
-    t.setAttribute("aria-selected", String(on));
-    t.tabIndex = on ? 0 : -1;
-    document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
-  });
-  tabs.forEach((t, i) => {
-    t.addEventListener("click", () => select(t));
-    t.addEventListener("keydown", e => {
-      const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-      if (!step) return;
-      e.preventDefault();
-      const next = tabs[(i + step + tabs.length) % tabs.length];
-      select(next); next.focus();
-    });
-  });
-  select(tabs[0]);
-
-  // enquiry
-  $$("[data-topic]").forEach(a => a.addEventListener("click", () => $("#topic").value = a.dataset.topic));
-  const form = $("#form"), notice = $("#notice"), copy = $("#copy");
-  form.addEventListener("submit", e => {
-    e.preventDefault();               // keeps everything the visitor typed
-    copy.textContent = "Copy my message";
-    notice.showModal();
-  });
-  $("#ok").addEventListener("click", () => notice.close());
-  copy.addEventListener("click", async () => {
-    const d = new FormData(form);
-    const text = "Subject: Enquiry - " + d.get("topic") + "\n\n" + d.get("message") + "\n\nName: " + d.get("name");
-    try {
-      await navigator.clipboard.writeText(text);
-    } catch {
-      const box = document.createElement("textarea");
-      box.value = text;
-      notice.append(box);
-      box.select();
-      const done = document.execCommand("copy");
-      box.remove();
-      if (!done) { copy.textContent = "Please copy from the form"; return; }
+  <!-- Organization structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SHAATRINEXL SOLUTIONS",
+    "alternateName": "SHAATRINEXL",
+    "url": "https://www.shaatrinexl.com/",
+    "description": "SHAATRINEXL SOLUTIONS is a Chennai-based technology company providing web development, software development, mobile applications, artificial intelligence, quantitative analytics, intelligent automation, fintech and Power BI data analytics solutions.",
+    "email": "gane5hkumar@yahoo.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "addressCountry": "IN"
     }
-    copy.textContent = "Copied ✓";
-  });
+  }
+  </script>
 
-  // scroll reveal
-  if ("IntersectionObserver" in window) {
-    const io = new IntersectionObserver(es => es.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add("show"); io.unobserve(e.target); }
-    }), { threshold: .08 });
-    $$(".reveal").forEach(el => io.observe(el));
-  } else $$(".reveal").forEach(el => el.classList.add("show"));
+  <style>
+    :root {
+      --navy: #1E2761;
+      --blue: #408EC6;
+      --deep: #121941;
+      --paper: #EEF2F9;
+      --white: #fff;
+      --ink: #141B3C;
+      --muted: #56607F;
+      --line: #1E276126;
+      --rail: 232px;
+      --pad: clamp(20px, 5vw, 76px);
+      --display: "Unbounded", system-ui, sans-serif;
+      --body: "Manrope", system-ui, sans-serif
+    }
 
-  // signature: scattered data settles into one signal
-  const cv = $("#signal"), ctx = cv.getContext("2d");
-  let w = 0, h = 0, pts = [], mx = -999, start = null, visible = true;
-  const curve = x => .72 - x * .42 + Math.sin(x * 15) * .085 + Math.sin(x * 37) * .035;
-  const build = () => {
-    const r = cv.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
-    w = r.width; h = r.height;
-    cv.width = w * dpr; cv.height = h * dpr;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const n = w < 600 ? 46 : 90;
-    pts = Array.from({ length: n }, (_, i) => ({ x: i / (n - 1), ry: Math.random(), phase: Math.random() * 6.28 }));
-  };
-  const draw = now => {
-    if (start === null) start = now;
-    const t = still ? 1 : Math.min((now - start) / 2600, 1);
-    ctx.clearRect(0, 0, w, h);
-    const P = pts.map(p => {
-      const order = Math.max(0, Math.min(1, t * 1.6 - p.x * .6));
-      const e = 1 - Math.pow(1 - order, 3);
-      const near = Math.max(0, 1 - Math.abs(p.x * w - mx) / 120);
-      const drift = still ? 0 : Math.sin(now / 900 + p.phase) * (3 + near * 38);
-      return { x: p.x * w, y: (p.ry + (curve(p.x) - p.ry) * e) * h * .84 + h * .03 + drift };
-    });
-    const fill = ctx.createLinearGradient(0, 0, 0, h);
-    fill.addColorStop(0, "rgba(64,142,198,.30)"); fill.addColorStop(1, "rgba(64,142,198,0)");
-    ctx.beginPath(); P.forEach((p, i) => i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y));
-    ctx.strokeStyle = "rgba(30,39,97," + t + ")"; ctx.lineWidth = 2; ctx.stroke();
-    ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath();
-    ctx.globalAlpha = t; ctx.fillStyle = fill; ctx.fill(); ctx.globalAlpha = 1;
-    P.forEach((p, i) => {
-      ctx.beginPath(); ctx.arc(p.x, p.y, i % 9 ? 2.2 : 5, 0, 6.29);
-      ctx.fillStyle = i % 9 ? "#408EC6" : "#1E2761"; ctx.fill();
-    });
-  };
-  const loop = now => { if (visible) draw(now); requestAnimationFrame(loop); };
-  build();
-  addEventListener("resize", () => { build(); if (still) draw(0); });
-  cv.addEventListener("pointermove", e => mx = e.clientX - cv.getBoundingClientRect().left);
-  cv.addEventListener("pointerleave", () => mx = -999);
-  if ("IntersectionObserver" in window) new IntersectionObserver(es => visible = es[0].isIntersecting).observe(cv);
-  if (still) draw(0); else requestAnimationFrame(loop);
-})();
-</script>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      font-family: var(--body);
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 3px
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: var(--display);
+      color: var(--navy);
+      line-height: 1.2;
+      font-weight: 600
+    }
+
+    h2 {
+      font-size: clamp(23px, 2.7vw, 38px);
+      letter-spacing: -.03em;
+      margin: 14px 0 16px;
+      max-width: 20ch
+    }
+
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue)
+    }
+
+    .label svg {
+      width: 34px;
+      height: 12px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2
+    }
+
+    .lead {
+      color: var(--muted);
+      max-width: 56ch
+    }
+
+    /* side rail */
+    .rail {
+      position: fixed;
+      inset: 0 auto 0 0;
+      width: var(--rail);
+      background: var(--navy);
+      color: #fff;
+      z-index: 30;
+      display: flex;
+      flex-direction: column;
+      padding: 28px 22px;
+      overflow-y: auto
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      gap: 12px
+    }
+
+    .logo svg {
+      width: 54px;
+      height: 54px
+    }
+
+    .logo b {
+      font-family: var(--display);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      line-height: 1
+    }
+
+    .logo b i {
+      font-style: normal;
+      font-weight: 400;
+      color: #8CC4EC
+    }
+
+    .logo small {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 10px;
+      letter-spacing: .52em;
+      color: #B9C6EA;
+      margin-top: -4px
+    }
+
+    .logo small:after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: #408EC6
+    }
+
+    .links {
+      margin: auto 0;
+      display: flex;
+      flex-direction: column;
+      position: relative
+    }
+
+    .links:before {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 20px;
+      bottom: 20px;
+      width: 1px;
+      background: #ffffff2e
+    }
+
+    .links a {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 10px 0;
+      font-size: 14px;
+      color: #B9C6EA;
+      position: relative;
+      transition: color .2s
+    }
+
+    .links a:before {
+      content: "";
+      width: 11px;
+      height: 11px;
+      background: var(--navy);
+      border: 1.5px solid #8b98c6;
+      transform: rotate(45deg);
+      flex: none;
+      transition: .25s
+    }
+
+    .links a:hover,
+    .links a.on {
+      color: #fff
+    }
+
+    .links a.on:before {
+      background: var(--blue);
+      border-color: #fff;
+      box-shadow: 0 0 0 5px #408ec640
+    }
+
+    .enquire {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--blue);
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 6px 6px 6px 18px;
+      border-radius: 40px
+    }
+
+    .enquire span {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #fff;
+      color: var(--navy);
+      display: grid;
+      place-items: center;
+      transition: transform .3s
+    }
+
+    .enquire:hover span {
+      transform: rotate(45deg)
+    }
+
+    .topbar,
+    .fab {
+      display: none
+    }
+
+    .page {
+      margin-left: var(--rail)
+    }
+
+    section {
+      padding: clamp(70px, 9vw, 120px) var(--pad);
+      scroll-margin-top: 0;
+      position: relative
+    }
+
+    /* hero */
+    #home {
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      padding: 0;
+      background: var(--white)
+    }
+
+    .hero-text {
+      padding: clamp(32px, 6vh, 80px) var(--pad) 10px
+    }
+
+    h1 {
+      font-size: clamp(27px, min(3.9vw, 7.4vh), 62px);
+      letter-spacing: -.04em;
+      line-height: 1.16;
+      margin: 16px 0 20px;
+      max-width: 21ch
+    }
+
+    h1 span {
+      color: var(--blue)
+    }
+
+    .hero-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 26px
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 26px;
+      font-weight: 700;
+      font-size: 14px
+    }
+
+    .actions a {
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--blue);
+      color: var(--navy);
+      transition: .2s
+    }
+
+    .actions a:hover {
+      color: var(--blue);
+      border-color: var(--navy)
+    }
+
+    .field {
+      position: relative;
+      flex: 1;
+      min-height: 200px
+    }
+
+    #signal {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block
+    }
+
+    .field ul {
+      position: absolute;
+      inset: auto var(--pad) 14px;
+      display: flex;
+      justify-content: space-between;
+      list-style: none;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      pointer-events: none
+    }
+
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: var(--navy);
+      color: #fff;
+      list-style: none
+    }
+
+    .pillars li {
+      padding: 20px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      border-left: 1px solid #ffffff24;
+      text-align: center
+    }
+
+    /* about: statement + rising steps */
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(24px, 5vw, 70px);
+      margin-top: 34px
+    }
+
+    .split p {
+      color: var(--muted)
+    }
+
+    .split p:first-child {
+      font-size: 18px;
+      color: var(--ink)
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      align-items: end;
+      margin-top: 70px;
+      border-bottom: 2px solid var(--navy)
+    }
+
+    .step {
+      padding: 22px 18px 26px;
+      border-top: 2px solid var(--blue);
+      border-left: 1px solid var(--line);
+      background: linear-gradient(180deg, #408ec624, #408ec600)
+    }
+
+    .step:nth-child(1) {
+      min-height: 250px
+    }
+
+    .step:nth-child(2) {
+      min-height: 300px
+    }
+
+    .step:nth-child(3) {
+      min-height: 350px
+    }
+
+    .step:nth-child(4) {
+      min-height: 400px
+    }
+
+    .step small {
+      display: block;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 14px
+    }
+
+    .step h3 {
+      font-size: 16px;
+      margin-bottom: 12px
+    }
+
+    .step p {
+      font-size: 14px;
+      color: var(--muted)
+    }
+
+    /* what we do: console */
+    #what {
+      background: var(--white)
+    }
+
+    .console {
+      display: grid;
+      grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+      margin-top: 44px;
+      border: 1px solid var(--line);
+      border-radius: 4px 60px 4px 4px;
+      overflow: hidden
+    }
+
+    .tabs {
+      display: flex;
+      flex-direction: column
+    }
+
+    .tab {
+      flex: 1;
+      text-align: left;
+      background: none;
+      border: 0;
+      border-bottom: 1px solid var(--line);
+      padding: 24px 26px;
+      font: 600 15px var(--display);
+      color: var(--navy);
+      cursor: pointer;
+      transition: background .25s, padding .25s
+    }
+
+    .tab:last-child {
+      border-bottom: 0
+    }
+
+    .tab:hover {
+      background: var(--paper)
+    }
+
+    .tab[aria-selected=true] {
+      background: var(--blue);
+      color: #fff;
+      padding-left: 40px
+    }
+
+    .panels {
+      background: var(--navy);
+      color: #fff;
+      min-height: 400px;
+      display: grid
+    }
+
+    .panel {
+      padding: clamp(28px, 4vw, 52px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 30px;
+      animation: in .5s ease
+    }
+
+    .panel[hidden] {
+      display: none
+    }
+
+    .panel svg {
+      width: 100%;
+      max-width: 420px;
+      height: 180px;
+      fill: none;
+      stroke: #8CC4EC;
+      stroke-width: 1.6
+    }
+
+    .panel svg .dash {
+      stroke-dasharray: 7 8;
+      animation: flow 2.4s linear infinite
+    }
+
+    .panel h3 {
+      color: #fff;
+      font-size: 22px;
+      margin-bottom: 12px
+    }
+
+    .panel p {
+      color: #CBD5F2;
+      max-width: 48ch
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: 28px;
+      list-style: none
+    }
+
+    .tags li {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      padding: 4px 18px;
+      border-right: 2px solid var(--blue)
+    }
+
+    .tags li:first-child {
+      padding-left: 0
+    }
+
+    .tags li:last-child {
+      border: 0
+    }
+
+    /* services: index rows */
+    .rows {
+      margin-top: 44px;
+      border-top: 2px solid var(--navy)
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: 76px minmax(0, 1fr) minmax(0, 1.2fr) 46px;
+      gap: 24px;
+      align-items: center;
+      padding: 32px 18px;
+      border-bottom: 1px solid var(--line);
+      position: relative;
+      isolation: isolate
+    }
+
+    .row:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--navy);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .4s cubic-bezier(.7, 0, .2, 1);
+      z-index: -1
+    }
+
+    .row svg {
+      width: 54px;
+      height: 54px;
+      fill: none;
+      stroke: var(--blue);
+      stroke-width: 1.8
+    }
+
+    .row h3 {
+      font-size: clamp(17px, 2vw, 25px);
+      transition: color .3s
+    }
+
+    .row p {
+      font-size: 14px;
+      color: var(--muted);
+      transition: color .3s
+    }
+
+    .row a {
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--blue);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--blue);
+      font-size: 18px;
+      transition: .3s
+    }
+
+    .row:hover:before,
+    .row:focus-within:before {
+      transform: scaleX(1)
+    }
+
+    .row:hover h3,
+    .row:focus-within h3 {
+      color: #fff
+    }
+
+    .row:hover p,
+    .row:focus-within p {
+      color: #CBD5F2
+    }
+
+    .row:hover a,
+    .row:focus-within a {
+      background: var(--blue);
+      color: #fff;
+      transform: rotate(45deg)
+    }
+
+    /* careers: path */
+    #careers {
+      background: var(--blue);
+      color: #fff;
+      clip-path: polygon(0 0, calc(100% - 90px) 0, 100% 90px, 100% 100%, 90px 100%, 0 calc(100% - 90px))
+    }
+
+    #careers h2,
+    #careers .label {
+      color: #fff
+    }
+
+    #careers p {
+      max-width: 68ch;
+      color: #fff;
+      font-weight: 500
+    }
+
+    .path {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      margin: 56px 0 40px;
+      position: relative
+    }
+
+    .path:before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 13px;
+      border-top: 2px dashed #ffffffa0
+    }
+
+    .path li {
+      position: relative;
+      padding-top: 46px;
+      font: 600 14px var(--display)
+    }
+
+    .path li:before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--navy);
+      border: 6px solid #fff
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--navy);
+      color: #fff;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 14px 28px;
+      border-radius: 40px;
+      border: 0;
+      font-family: var(--body);
+      cursor: pointer
+    }
+
+    .pill:hover {
+      background: var(--deep)
+    }
+
+    /* contact */
+    .contact {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      gap: clamp(30px, 5vw, 70px);
+      margin-top: 44px
+    }
+
+    dl div {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line)
+    }
+
+    dt {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--blue)
+    }
+
+    dd {
+      color: var(--navy);
+      font-weight: 500;
+      overflow-wrap: anywhere
+    }
+
+    dd a {
+      border-bottom: 1px solid var(--blue)
+    }
+
+    form {
+      background: var(--white);
+      padding: clamp(24px, 3vw, 40px);
+      border-radius: 4px 60px 4px 4px;
+      box-shadow: 0 30px 60px -30px #1e276155
+    }
+
+    .f {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 22px
+    }
+
+    .f input,
+    .f select,
+    .f textarea {
+      display: block;
+      width: 100%;
+      margin-top: 4px;
+      border: 0;
+      border-bottom: 2px solid var(--line);
+      background: none;
+      font: 500 16px var(--body);
+      color: var(--ink);
+      padding: 9px 0;
+      border-radius: 0
+    }
+
+    .f input:focus,
+    .f select:focus,
+    .f textarea:focus {
+      outline: 0;
+      border-color: var(--blue)
+    }
+
+    .note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 12px
+    }
+
+    /* enquiry popup */
+    dialog {
+      margin: auto;
+      width: min(440px, calc(100% - 32px));
+      max-height: calc(100% - 32px);
+      border: 0;
+      border-top: 5px solid var(--blue);
+      border-radius: 4px 40px 4px 4px;
+      padding: 34px 30px 28px;
+      background: var(--white);
+      color: var(--ink);
+      box-shadow: 0 30px 70px #12194166
+    }
+
+    dialog::backdrop {
+      background: #121941b3;
+      backdrop-filter: blur(3px)
+    }
+
+    dialog[open] {
+      animation: pop .3s ease
+    }
+
+    dialog h3 {
+      font-size: 19px;
+      margin-bottom: 12px
+    }
+
+    dialog p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 12px
+    }
+
+    dialog .mail {
+      display: block;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--paper);
+      padding: 12px 14px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      overflow-wrap: anywhere;
+      user-select: all
+    }
+
+    .choices {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px
+    }
+
+    .pill.alt {
+      background: var(--white);
+      color: var(--navy);
+      box-shadow: inset 0 0 0 2px var(--navy)
+    }
+
+    .pill.alt:hover {
+      background: var(--paper)
+    }
+
+    @keyframes pop {
+      from {
+        opacity: 0;
+        transform: translateY(14px) scale(.97)
+      }
+    }
+
+    /* footer */
+    footer {
+      background: var(--deep);
+      color: #B9C6EA;
+      padding: 54px var(--pad) 30px;
+      font-size: 13px;
+      overflow: hidden
+    }
+
+    .foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 20px
+    }
+
+    .foot nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px
+    }
+
+    .foot a:hover {
+      color: #fff
+    }
+
+    .giant {
+      display: block;
+      width: 100%;
+      margin: 34px 0 18px
+    }
+
+    .giant text {
+      font-family: var(--display);
+      font-weight: 700;
+      font-size: 118px;
+      fill: none;
+      stroke: #408EC6;
+      stroke-width: 1.2
+    }
+
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .7s, transform .7s
+    }
+
+    .js .reveal.show {
+      opacity: 1;
+      transform: none
+    }
+
+    @keyframes in {
+      from {
+        opacity: 0;
+        transform: translateX(18px)
+      }
+    }
+
+    @keyframes flow {
+      to {
+        stroke-dashoffset: -30
+      }
+    }
+
+    @media(max-width:1100px) {
+      .steps {
+        grid-template-columns: 1fr 1fr;
+        align-items: stretch
+      }
+
+      .step:nth-child(n) {
+        min-height: 0
+      }
+
+      .row {
+        grid-template-columns: 60px minmax(0, 1fr) 46px
+      }
+
+      .row p {
+        grid-column: 2/4;
+        grid-row: 2
+      }
+    }
+
+    @media(max-width:900px) {
+      .rail {
+        inset: 0;
+        width: auto;
+        padding: 90px 28px 30px;
+        transform: translateY(-105%);
+        visibility: hidden;
+        transition: transform .4s, visibility .4s
+      }
+
+      .rail.open {
+        transform: none;
+        visibility: visible
+      }
+
+      .rail .logo {
+        display: none
+      }
+
+      .topbar {
+        display: flex;
+        position: fixed;
+        inset: 0 0 auto;
+        height: 66px;
+        z-index: 40;
+        background: var(--navy);
+        color: #fff;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 18px
+      }
+
+      .topbar .logo {
+        flex-direction: row;
+        align-items: center;
+        gap: 10px
+      }
+
+      .topbar .logo svg {
+        width: 38px;
+        height: 38px
+      }
+
+      .topbar .logo span {
+        display: flex;
+        flex-direction: column;
+        gap: 7px
+      }
+
+      .topbar .logo b {
+        font-size: 15px
+      }
+
+      .topbar .logo small:after {
+        display: none
+      }
+
+      .menu {
+        background: none;
+        border: 1px solid #ffffff55;
+        border-radius: 40px;
+        color: #fff;
+        font: 700 13px var(--body);
+        padding: 8px 16px;
+        cursor: pointer
+      }
+
+      .fab {
+        display: flex;
+        position: fixed;
+        right: 16px;
+        bottom: 16px;
+        z-index: 25;
+        box-shadow: 0 10px 28px #12194166
+      }
+
+      .page {
+        margin-left: 0;
+        padding-top: 66px
+      }
+
+      section {
+        scroll-margin-top: 66px
+      }
+
+      #home {
+        min-height: calc(100svh - 66px)
+      }
+
+      .split,
+      .console,
+      .contact {
+        grid-template-columns: 1fr
+      }
+    }
+
+    @media(max-width:600px) {
+      .pillars {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .pillars li {
+        border-bottom: 1px solid #ffffff24
+      }
+
+      .steps,
+      .path {
+        grid-template-columns: 1fr
+      }
+
+      .path:before {
+        right: auto;
+        top: 0;
+        bottom: 0;
+        left: 13px;
+        border-top: 0;
+        border-left: 2px dashed #ffffffa0
+      }
+
+      .path li {
+        padding: 2px 0 34px 48px
+      }
+
+      .field ul {
+        font-size: 10px
+      }
+
+      #careers {
+        clip-path: polygon(0 0, calc(100% - 40px) 0, 100% 40px, 100% 100%, 40px 100%, 0 calc(100% - 40px))
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto
+      }
+
+      *,
+      *:before,
+      *:after {
+        animation: none !important;
+        transition: none !important
+      }
+
+      .js .reveal {
+        opacity: 1;
+        transform: none
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 64 64">
+      <path d="M32 3 59 18.5v27L32 61 5 45.5v-27Z" fill="none" stroke="#408EC6" stroke-width="2" />
+      <path d="M15 47 32 15l17 32" fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"
+        stroke-linecap="round" />
+      <path d="M19 41 28 34l7 5 14-14" fill="none" stroke="#8CC4EC" stroke-width="3" stroke-linecap="round" />
+      <circle cx="49" cy="25" r="4" fill="#408EC6" />
+    </symbol>
+    <symbol id="tick" viewBox="0 0 34 12">
+      <path d="M1 9h7l4-7 6 9 5-8 3 4h7" />
+    </symbol>
+  </svg>
+
+  <div class="topbar">
+    <a class="logo" href="#home"><svg>
+        <use href="#mark" />
+      </svg><span><b>SHAATRI<i>NEXL</i></b><small>SOLUTION</small></span></a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="rail">Menu</button>
+  </div>
+
+  <header class="rail" id="rail">
+    <a class="logo" href="#home" aria-label="SHAATRINEXL Solution home"><svg>
+        <use href="#mark" />
+      </svg><b>SHAATRI<i>NEXL</i></b><small>SOLUTION</small></a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About Us</a><a href="#what">What We Do</a><a
+        href="#services">Services</a><a href="#careers">Careers</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="enquire" href="#contact">Enquire now <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <a class="enquire fab" href="#contact">Enquire <span aria-hidden="true">↗</span></a>
+
+  <main class="page">
+    <section id="home">
+      <div class="hero-text">
+        <span class="label"><svg>
+            <use href="#tick" />
+          </svg>Technology · Intelligence · Progress</span>
+        <h1>Building intelligent solutions for a <span>connected future.</span></h1>
+        <div class="hero-row">
+          <p class="lead">SHAATRINEXL brings together artificial intelligence, quantitative analytics, software
+            engineering and intelligent automation to simplify complex challenges and support better decisions.</p>
+          <div class="actions"><a href="#what">Explore What We Do →</a><a href="#about">Discover SHAATRINEXL</a></div>
+        </div>
+      </div>
+      <div class="field">
+        <canvas id="signal" aria-hidden="true"></canvas>
+        <ul>
+          <li>DATA</li>
+          <li>AI &amp; ML</li>
+          <li>FINTECH</li>
+        </ul>
+      </div>
+      <ul class="pillars">
+        <li>Intelligent Technology</li>
+        <li>Data-Driven Thinking</li>
+        <li>Engineering Excellence</li>
+        <li>Continuous Learning</li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <div class="reveal">
+        <span class="label"><svg>
+            <use href="#tick" />
+          </svg>About SHAATRINEXL</span>
+        <h2>Technology with purpose. Innovation with impact.</h2>
+        <p class="lead">We build practical technology that simplifies work and supports better decisions.</p>
+      </div>
+      <div class="split reveal">
+        <p>SHAATRINEXL is an emerging technology initiative developing solutions through artificial intelligence,
+          quantitative analytics and intelligent automation. We aim to empower individuals and businesses with
+          data-driven technologies that simplify complex challenges, strengthen decision-making and support digital
+          transformation.</p>
+        <p>Our focus includes financial technology platforms combining algorithmic trading, real-time market
+          intelligence, strategy backtesting, predictive analytics and intelligent risk management. We also value
+          practical learning, technical mentorship and the growth of future technology professionals.</p>
+      </div>
+      <div class="steps reveal">
+        <article class="step"><small>01 Mission</small>
+          <h3>Empower through technology</h3>
+          <p>Build accessible, data-driven solutions that simplify challenges and improve decisions.</p>
+        </article>
+        <article class="step"><small>02 Vision</small>
+          <h3>Build for the future</h3>
+          <p>Grow an innovation-led technology ecosystem where ideas become useful digital solutions.</p>
+        </article>
+        <article class="step"><small>03 Approach</small>
+          <h3>Engineer with purpose</h3>
+          <p>Combine analytical thinking, responsible engineering and continuous improvement.</p>
+        </article>
+        <article class="step"><small>04 Values</small>
+          <h3>Learn and collaborate</h3>
+          <p>Encourage curiosity, mentorship, teamwork and engineering excellence.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="what">
+      <div class="reveal">
+        <span class="label"><svg>
+            <use href="#tick" />
+          </svg>What We Do</span>
+        <h2>Where intelligence meets engineering.</h2>
+        <p class="lead">Our focus areas combine emerging technologies with practical software and analytical
+          capabilities.</p>
+      </div>
+      <div class="console reveal">
+        <div class="tabs" role="tablist" aria-label="Focus areas">
+          <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="true">Artificial
+            Intelligence</button>
+          <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false">Quantitative
+            Analytics</button>
+          <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false">Intelligent
+            Automation</button>
+          <button class="tab" role="tab" id="t4" aria-controls="p4" aria-selected="false">Financial Technology</button>
+        </div>
+        <div class="panels">
+          <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+            <svg viewBox="0 0 420 180" aria-hidden="true">
+              <path class="dash"
+                d="M40 40 180 30 320 90M40 40l140 60 140-10M40 140l140-40L320 90M40 140l140 15 140-65M40 40l140 115M40 140 180 30" />
+              <g fill="#1E2761">
+                <circle cx="40" cy="40" r="11" />
+                <circle cx="40" cy="140" r="11" />
+                <circle cx="180" cy="30" r="11" />
+                <circle cx="180" cy="100" r="11" />
+                <circle cx="180" cy="155" r="11" />
+                <circle cx="320" cy="90" r="17" />
+              </g>
+            </svg>
+            <div>
+              <h3>Artificial Intelligence</h3>
+              <p>AI and machine learning approaches for intelligent workflows, pattern discovery, predictive insights
+                and data-assisted decisions.</p>
+            </div>
+          </div>
+          <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2">
+            <svg viewBox="0 0 420 180" aria-hidden="true">
+              <path d="M20 10v150h390" />
+              <path class="dash" d="M20 150C110 148 140 30 210 30s100 118 200 120" />
+              <path
+                d="M80 160v-22M115 160v-50M150 160V72M185 160V36M220 160V32M255 160V58M290 160v-68M325 160v-36M360 160v-18" />
+            </svg>
+            <div>
+              <h3>Quantitative Analytics</h3>
+              <p>Analytical methods, statistical thinking and data modelling to understand complex information and
+                evaluate strategies.</p>
+            </div>
+          </div>
+          <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3">
+            <svg viewBox="0 0 420 180" aria-hidden="true">
+              <rect x="10" y="65" width="80" height="50" rx="8" />
+              <rect x="170" y="10" width="80" height="50" rx="8" />
+              <rect x="170" y="120" width="80" height="50" rx="8" />
+              <rect x="330" y="65" width="80" height="50" rx="25" />
+              <path class="dash" d="M90 90h40V35h40M130 90v55h40M250 35h40v55h40M250 145h40V90" />
+            </svg>
+            <div>
+              <h3>Intelligent Automation</h3>
+              <p>Automation-led workflows that reduce repetitive effort, connect processes and improve operational
+                consistency.</p>
+            </div>
+          </div>
+          <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4">
+            <svg viewBox="0 0 420 180" aria-hidden="true">
+              <path d="M35 100v60M85 80v70M135 95v55M185 60v70M235 70v55M285 35v75M335 40v55M385 10v65" />
+              <g fill="#8CC4EC">
+                <path d="M25 115h20v30H25zM75 100h20v35H75zM175 75h20v40h-20zM275 50h20v45h-20zM375 22h20v40h-20z" />
+              </g>
+              <g fill="#1E2761">
+                <path d="M125 108h20v28h-20zM225 82h20v30h-20zM325 52h20v30h-20z" />
+              </g>
+              <path class="dash" d="M10 150 135 118 235 100 335 62 410 30" />
+            </svg>
+            <div>
+              <h3>Financial Technology</h3>
+              <p>Technology concepts for algorithmic trading, market intelligence, backtesting, predictive analytics and
+                risk management.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <ul class="tags">
+        <li>AI &amp; Machine Learning</li>
+        <li>Market Intelligence</li>
+        <li>Algorithmic Trading</li>
+        <li>Predictive Analytics</li>
+        <li>Backtesting</li>
+        <li>Risk Management</li>
+        <li>Workflow Automation</li>
+      </ul>
+    </section>
+
+    <section id="services">
+      <div class="reveal">
+        <span class="label"><svg>
+            <use href="#tick" />
+          </svg>Our Services</span>
+        <h2>Digital capabilities for real-world needs.</h2>
+        <p class="lead">From planning and development to analytics and automation, we focus on practical solutions
+          around business requirements.</p>
+      </div>
+      <div class="rows reveal">
+        <article class="row">
+          <svg viewBox="0 0 54 54" aria-hidden="true">
+            <rect x="4" y="8" width="46" height="38" rx="4" />
+            <path d="M4 19h46M11 14h2M17 14h2M21 27l-7 6 7 6M33 27l7 6-7 6" />
+          </svg>
+          <h3>Web Development</h3>
+          <p>Responsive websites and web applications designed for usability, performance and a clear digital presence.
+          </p>
+          <a href="#contact" data-topic="Web Development" aria-label="Enquire about Web Development">↗</a>
+        </article>
+        <article class="row">
+          <svg viewBox="0 0 54 54" aria-hidden="true">
+            <path d="M27 4 48 15 27 26 6 15ZM6 27l21 11 21-11M6 39l21 11 21-11" />
+          </svg>
+          <h3>Software Development</h3>
+          <p>Custom software solutions that support business workflows, operational needs and process improvement.</p>
+          <a href="#contact" data-topic="Software Development" aria-label="Enquire about Software Development">↗</a>
+        </article>
+        <article class="row">
+          <svg viewBox="0 0 54 54" aria-hidden="true">
+            <rect x="14" y="3" width="26" height="48" rx="6" />
+            <path d="M23 9h8M23 44h8M20 22h14M20 29h9" />
+          </svg>
+          <h3>Mobile App Development</h3>
+          <p>Mobile application experiences planned around user needs, functionality and connected services.</p>
+          <a href="#contact" data-topic="Mobile App Development" aria-label="Enquire about Mobile App Development">↗</a>
+        </article>
+        <article class="row">
+          <svg viewBox="0 0 54 54" aria-hidden="true">
+            <path d="M5 5v44h44M14 41V29h6v12M26 41V19h6v22M38 41V10h6v31" />
+          </svg>
+          <h3>Power BI &amp; Data Analytics</h3>
+          <p>Data preparation, modelling, interactive dashboards and reporting to turn information into useful insights.
+          </p>
+          <a href="#contact" data-topic="Power BI & Data Analytics"
+            aria-label="Enquire about Power BI and Data Analytics">↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="careers">
+      <div class="reveal">
+        <span class="label"><svg>
+            <use href="#tick" />
+          </svg>Careers &amp; Learning</span>
+        <h2>Learn by building. Grow by solving.</h2>
+        <p>We believe the next generation of technology professionals grows through practical exposure, guidance and
+          continuous learning. Our planned paid internship programmes are intended to offer hands-on project experience,
+          technical mentorship and opportunities to strengthen professional skills in emerging technologies.</p>
+        <ul class="path">
+          <li>Hands-on Project Exposure</li>
+          <li>Technical Mentorship</li>
+          <li>Practical Learning</li>
+        </ul>
+        <a class="pill" href="#contact" data-topic="Careers & Learning">Contact Us →</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="reveal">
+        <span class="label"><svg>
+            <use href="#tick" />
+          </svg>Contact</span>
+        <h2>Connect with SHAATRINEXL.</h2>
+        <p class="lead">For company-related communication, reach us through the contact details below.</p>
+      </div>
+      <div class="contact reveal">
+        <dl>
+          <div>
+            <dt>Company</dt>
+            <dd>SHAATRINEXL</dd>
+          </div>
+          <div>
+            <dt>Location</dt>
+            <dd>Chennai, Tamil Nadu, India</dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a href="mailto:gane5hkumar@yahoo.com">gane5hkumar@yahoo.com</a></dd>
+          </div>
+          <div>
+            <dt>Contact</dt>
+            <dd>For business communication, please use the company email above.</dd>
+          </div>
+        </dl>
+        <form id="form">
+          <label class="f">Your name<input name="name" required autocomplete="name"></label>
+          <label class="f">I am interested in
+            <select name="topic" id="topic">
+              <option>General enquiry</option>
+              <option>Web Development</option>
+              <option>Software Development</option>
+              <option>Mobile App Development</option>
+              <option>Power BI &amp; Data Analytics</option>
+              <option>Careers &amp; Learning</option>
+            </select>
+          </label>
+          <label class="f">Message<textarea name="message" rows="3" required></textarea></label>
+          <button class="pill" type="submit">Send enquiry →</button>
+        </form>
+      </div>
+    </section>
+
+    <dialog id="notice" aria-labelledby="noticeTitle">
+      <h3 id="noticeTitle">Thank you for your enquiry</h3>
+      <p>We apologise for the inconvenience. Our online enquiry system is not yet connected, so this form cannot send
+        your message at the moment.</p>
+      <p>We kindly request you to email your enquiry directly to:</p>
+      <span class="mail">gane5hkumar@yahoo.com</span>
+      <p>Your details remain in the form. You can copy them and paste them into your email.</p>
+      <div class="choices">
+        <button type="button" class="pill" id="ok" autofocus>OK</button>
+        <button type="button" class="pill alt" id="copy">Copy my message</button>
+      </div>
+    </dialog>
+
+    <footer>
+      <div class="foot">
+        <span>Intelligence. Innovation. Automation.</span>
+        <nav aria-label="Footer"><a href="#about">About</a><a href="#what">What We Do</a><a
+            href="#services">Services</a><a href="#careers">Careers</a><a href="#contact">Contact</a></nav>
+      </div>
+      <svg class="giant" viewBox="0 0 1000 130" aria-hidden="true"><text x="2" y="112" textLength="996"
+          lengthAdjust="spacingAndGlyphs">SHAATRINEXL</text></svg>
+      <div>© <span id="year"></span> SHAATRINEXL. All rights reserved.</div>
+    </footer>
+  </main>
+
+  <script>
+
+    (() => {
+      document.documentElement.classList.add("js");
+      const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+      const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      $("#year").textContent = new Date().getFullYear();
+
+      // mobile menu
+      const rail = $("#rail"), menu = $("#menu");
+      const setMenu = open => {
+        rail.classList.toggle("open", open);
+        menu.setAttribute("aria-expanded", String(open));
+        menu.textContent = open ? "Close" : "Menu";
+      };
+      menu.addEventListener("click", () => setMenu(!rail.classList.contains("open")));
+      $$(".rail a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+      addEventListener("keydown", e => e.key === "Escape" && setMenu(false));
+
+      // highlight current section
+      const links = $$(".links a");
+      const spy = () => {
+        let id = "home";
+        $$("section").forEach(s => { if (s.getBoundingClientRect().top < innerHeight * .4) id = s.id; });
+        if (innerHeight + scrollY >= document.body.scrollHeight - 4) id = "contact";
+        links.forEach(a => a.classList.toggle("on", a.hash === "#" + id));
+      };
+      addEventListener("scroll", spy, { passive: true }); spy();
+
+      // focus area tabs
+      const tabs = $$(".tab");
+      const select = tab => tabs.forEach(t => {
+        const on = t === tab;
+        t.setAttribute("aria-selected", String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+      });
+      tabs.forEach((t, i) => {
+        t.addEventListener("click", () => select(t));
+        t.addEventListener("keydown", e => {
+          const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+          if (!step) return;
+          e.preventDefault();
+          const next = tabs[(i + step + tabs.length) % tabs.length];
+          select(next); next.focus();
+        });
+      });
+      select(tabs[0]);
+
+      // enquiry
+      $$("[data-topic]").forEach(a => a.addEventListener("click", () => $("#topic").value = a.dataset.topic));
+      const form = $("#form"), notice = $("#notice"), copy = $("#copy");
+      form.addEventListener("submit", e => {
+        e.preventDefault();               // keeps everything the visitor typed
+        copy.textContent = "Copy my message";
+        notice.showModal();
+      });
+      $("#ok").addEventListener("click", () => notice.close());
+      copy.addEventListener("click", async () => {
+        const d = new FormData(form);
+        const text = "Subject: Enquiry - " + d.get("topic") + "\n\n" + d.get("message") + "\n\nName: " + d.get("name");
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch {
+          const box = document.createElement("textarea");
+          box.value = text;
+          notice.append(box);
+          box.select();
+          const done = document.execCommand("copy");
+          box.remove();
+          if (!done) { copy.textContent = "Please copy from the form"; return; }
+        }
+        copy.textContent = "Copied ✓";
+      });
+
+      // scroll reveal
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver(es => es.forEach(e => {
+          if (e.isIntersecting) { e.target.classList.add("show"); io.unobserve(e.target); }
+        }), { threshold: .08 });
+        $$(".reveal").forEach(el => io.observe(el));
+      } else $$(".reveal").forEach(el => el.classList.add("show"));
+
+      // signature: scattered data settles into one signal
+      const cv = $("#signal"), ctx = cv.getContext("2d");
+      let w = 0, h = 0, pts = [], mx = -999, start = null, visible = true;
+      const curve = x => .72 - x * .42 + Math.sin(x * 15) * .085 + Math.sin(x * 37) * .035;
+      const build = () => {
+        const r = cv.getBoundingClientRect(), dpr = Math.min(devicePixelRatio || 1, 2);
+        w = r.width; h = r.height;
+        cv.width = w * dpr; cv.height = h * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const n = w < 600 ? 46 : 90;
+        pts = Array.from({ length: n }, (_, i) => ({ x: i / (n - 1), ry: Math.random(), phase: Math.random() * 6.28 }));
+      };
+      const draw = now => {
+        if (start === null) start = now;
+        const t = still ? 1 : Math.min((now - start) / 2600, 1);
+        ctx.clearRect(0, 0, w, h);
+        const P = pts.map(p => {
+          const order = Math.max(0, Math.min(1, t * 1.6 - p.x * .6));
+          const e = 1 - Math.pow(1 - order, 3);
+          const near = Math.max(0, 1 - Math.abs(p.x * w - mx) / 120);
+          const drift = still ? 0 : Math.sin(now / 900 + p.phase) * (3 + near * 38);
+          return { x: p.x * w, y: (p.ry + (curve(p.x) - p.ry) * e) * h * .84 + h * .03 + drift };
+        });
+        const fill = ctx.createLinearGradient(0, 0, 0, h);
+        fill.addColorStop(0, "rgba(64,142,198,.30)"); fill.addColorStop(1, "rgba(64,142,198,0)");
+        ctx.beginPath(); P.forEach((p, i) => i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y));
+        ctx.strokeStyle = "rgba(30,39,97," + t + ")"; ctx.lineWidth = 2; ctx.stroke();
+        ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath();
+        ctx.globalAlpha = t; ctx.fillStyle = fill; ctx.fill(); ctx.globalAlpha = 1;
+        P.forEach((p, i) => {
+          ctx.beginPath(); ctx.arc(p.x, p.y, i % 9 ? 2.2 : 5, 0, 6.29);
+          ctx.fillStyle = i % 9 ? "#408EC6" : "#1E2761"; ctx.fill();
+        });
+      };
+      const loop = now => { if (visible) draw(now); requestAnimationFrame(loop); };
+      build();
+      addEventListener("resize", () => { build(); if (still) draw(0); });
+      cv.addEventListener("pointermove", e => mx = e.clientX - cv.getBoundingClientRect().left);
+      cv.addEventListener("pointerleave", () => mx = -999);
+      if ("IntersectionObserver" in window) new IntersectionObserver(es => visible = es[0].isIntersecting).observe(cv);
+      if (still) draw(0); else requestAnimationFrame(loop);
+    })();
+  </script>
 </body>
+
 </html>
